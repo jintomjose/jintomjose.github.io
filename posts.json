@@ -1,5 +1,16 @@
 [
   {
+    "title": "43,000 agents were running at once inside Anthropic in October. Against 5,300 employees.",
+    "url": "https://jintomjose.github.io/blog/43000-agents-at-anthropic/",
+    "date": "2026-12-18",
+    "tags": [
+      "AI",
+      "Product"
+    ],
+    "summary": "43,000 agents were running at once inside Anthropic in October. Against 5,300 employees. That's from their new report, Evidence from scaling agents at…",
+    "readingMinutes": 2
+  },
+  {
     "title": "The work did not disappear. It moved upstream",
     "url": "https://jintomjose.github.io/blog/work-moved-upstream/",
     "date": "2026-10-27",

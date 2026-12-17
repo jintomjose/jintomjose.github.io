@@ -7,6 +7,28 @@
   <description>Notes on product, data and AI-native building.</description>
   <language>en</language>
   <item>
+    <title>43,000 agents were running at once inside Anthropic in October. Against 5,300 employees.</title>
+    <link>https://jintomjose.github.io/blog/43000-agents-at-anthropic/</link>
+    <guid isPermaLink="true">https://jintomjose.github.io/blog/43000-agents-at-anthropic/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 GMT</pubDate>
+    <description>43,000 agents were running at once inside Anthropic in October. Against 5,300 employees. That's from their new report, Evidence from scaling agents at…</description>
+    <content:encoded><![CDATA[<p>43,000 agents were running at once inside Anthropic in October. Against 5,300 employees.</p>
+<p>That's from their new report, Evidence from scaling agents at Anthropic. The number makes the headline. What stayed with me is how closely the findings match my own builds, at a much smaller scale.</p>
+<p>My habit-tracker app had a clear outcome and a backlog I'd spent real time on. I let the agents run, and they built 89% of the scope.</p>
+<p>My social media factory went the other way. The outcome was still taking shape, so every run meant guiding the agents, collecting feedback and running it again. It took far longer, and I stayed in the loop the whole way.</p>
+<p>I thought that was just me. Turns out Anthropic measured it:<br>→ across 14 internal tests, their team scaling factor ran from 0.38 to 0.91 (1.0 means every extra agent adds full value), depending on how cleanly the task splits into independent pieces<br>→ open-ended requests from people grew about 11x, and for that work even the person asking may not know what a good result looks like<br>→ one agent team asked for permission 61,435 times in a single day</p>
+<p>Their own line: &quot;agents' judgment is not a substitute for clear policy.&quot;</p>
+<p>So how you operate with agents becomes a product play. It starts with the business outcome, then the discovery and scoping that set the boundaries agents build inside.</p>
+<p>Can agents do discovery? They can help a lot. I prepare the context, talk it through with Wispr Flow, write down the outcome I want, and give the agents skills to verify their own work. The thinking on the hard problems stays with me.</p>
+<p>Builders, be mindful. When agents never get tired, it's easy to build for the sake of building.</p>
+<p><strong>Keep the main thing the main thing --&gt; Business outcomes.</strong></p>
+<p>Where do you draw the line between what your agents run alone and what you still steer?</p>
+<p>P.S. The full report is in the first comment.</p>
+<p>Report: <a href="https://www.anthropic.com/institute/scaling-agents" rel="noopener">Evidence from scaling agents at Anthropic</a></p>]]></content:encoded>
+    <category>AI</category>
+    <category>Product</category>
+  </item>
+  <item>
     <title>The work did not disappear. It moved upstream</title>
     <link>https://jintomjose.github.io/blog/work-moved-upstream/</link>
     <guid isPermaLink="true">https://jintomjose.github.io/blog/work-moved-upstream/</guid>

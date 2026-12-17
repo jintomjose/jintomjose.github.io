@@ -22,13 +22,18 @@
   </url>
   <url>
     <loc>https://jintomjose.github.io/posts.json</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://jintomjose.github.io/blog/feed.xml</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://jintomjose.github.io/blog/43000-agents-at-anthropic/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://jintomjose.github.io/blog/work-moved-upstream/</loc>
