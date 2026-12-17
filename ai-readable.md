@@ -1,6 +1,6 @@
-# Jinto Jose — AI-Readable Profile
+# Jinto Jose: AI-Readable Profile
 
-> This file is structured for machine parsing. It contains complete professional context, project metadata, and links for Jinto Jose's portfolio.
+> Structured for machine parsing: role, career, projects and links for Jinto Jose. Last updated 2026-12-18.
 
 ---
 
@@ -9,7 +9,8 @@
 | Field | Value |
 |---|---|
 | Name | Jinto Jose |
-| Role | Head of Product |
+| Role | AI Transformation Lead, ING Netherlands (strategy office), since June 2026 |
+| Previous role | Head of (Data) Product, ING Netherlands, June 2021 to June 2026 |
 | Location | Netherlands |
 | GitHub | https://github.com/jintomjose |
 | Portfolio | https://jintomjose.github.io |
@@ -20,14 +21,14 @@
 
 ## PROFESSIONAL SUMMARY
 
-Jinto Jose is a Head of Product with over a decade of experience in the data domain. He has architected data pipelines, built financial data systems, and designed data products for enterprise and financial institutions. He moved from data architecture into product leadership — leading teams, shipping roadmaps, and connecting data intelligence to business outcomes. He is now building and shipping AI-native full-stack web applications using Claude API, React, Next.js, Vercel, Firebase and Supabase — several of them live and in daily use by real people.
+Jinto Jose works on AI transformation in ING Netherlands' strategy office: how teams work, decide and build when agents do more of the work. Before that he was Head of (Data) Product at ING for five years, leading about 55 people across the Netherlands, Romania, India and the Philippines. He has 17 years in tech, 13 of them in data: pipelines, financial data systems and data products for banks and a commodity trader. In his own time he builds apps and developer tools with coding agents, mostly under his studio Notio Spiritus, and writes about it on his blog.
 
-**Three-era career arc:**
-1. **Data Domain (13+ years)** — Data architecture, pipelines, financial data systems. Specialist in data product thinking: discoverable, addressable, trustworthy, self-describing.
-2. **Product Leadership** — Head of Product for data-intensive organisations. Built product culture, shipped roadmaps, connected data layer to business outcomes.
-3. **AI-Native Builder (2025–present)** — Building full-stack AI applications from scratch. Stack: Claude API, React/Vite, Next.js, TypeScript, Vercel, Firebase, Supabase, GitHub.
+**Career in three stages:**
+1. **Data (13+ years):** data architecture, pipelines, financial data systems, data product design.
+2. **Product leadership (2019 to 2026):** Product Owner, then Head of (Data) Product at ING.
+3. **AI transformation and building (2025 to present):** AI Transformation Lead at ING since June 2026; builds his own apps and tools with Claude Code, React, Next.js, Vercel, Firebase and Supabase.
 
-**Core domains:** Financial Data · AI Applications · Product Intelligence · Consumer Apps
+**Core domains:** Financial data · AI adoption · Product · Consumer apps
 
 ---
 
@@ -55,7 +56,7 @@ Jinto Jose is a Head of Product with over a decade of experience in the data dom
 
 Grouped into four tracks: **AI Builds**, **Apps** (shipped products), **Data Products**, and **Research & Strategy**.
 
-### AI BUILDS — full-stack AI applications
+### AI BUILDS
 
 #### 1. Inbox Intelligence
 | Field | Value |
@@ -90,9 +91,30 @@ Grouped into four tracks: **AI Builds**, **Apps** (shipped products), **Data Pro
 | Stack | Next.js · TypeScript · Neon Postgres · Drizzle · Auth.js · Vercel |
 | Description | Personal health tracker with a chat-first input port — plain sentences like "slept 5h, 8k steps, push A" are parsed into structured data, then shown back as a swipeable dashboard of rings, trends and streaks. Separate from the personal "Physical Transformation" programme; this is only the software. |
 
+#### 3a. Neuron
+| Field | Value |
+|---|---|
+| Type | AI Application · Knowledge tooling |
+| Status | Early access |
+| Domain | AI / Team knowledge |
+| GitHub | Private repository |
+| Live | https://neuron.notiospiritus.org |
+| Stack | Python · LLM (Claude by default; OpenAI, Azure OpenAI, Ollama and others supported) |
+| Description | Point it at a product repository, a shared folder or meeting transcripts. It builds four layers: a knowledge base, an ontology, a knowledge graph where every link is backed by a quote that code verifies, and a "product brain" of decisions, rules, risks and open questions. Works at product, domain and enterprise level. |
+
+#### 3b. Mini Software Factory
+| Field | Value |
+|---|---|
+| Type | Developer kit · Open source |
+| Status | Public |
+| Domain | AI-assisted software delivery |
+| GitHub | https://github.com/jintomjose/mini-software-factory |
+| Stack | Claude Code · Markdown templates · Python 3 |
+| Description | The system around a coding agent, as a kit copied into a repo: intent, spec and plan templates, CLAUDE.md, skills and subagents, two hooks and a CI check. Used on Jinto's own products. |
+
 ---
 
-### APPS — shipped products, real users
+### APPS
 
 #### 4. Notio Spiritus — App Studio
 | Field | Value |
@@ -103,7 +125,7 @@ Grouped into four tracks: **AI Builds**, **Apps** (shipped products), **Data Pro
 | Live | https://notiospiritus.org |
 | Instagram | https://www.instagram.com/notio.spiritus |
 | Assets | Notio-Spiritus-Skills — private library of reusable Claude skills (communication, product, discovery, tech) that seeds the studio |
-| Description | Independent app studio building EU-hosted, privacy-first products that respect your time and your data. Umbrella for Momentum and future apps. |
+| Description | Small independent app studio. EU-hosted, privacy-first apps. Umbrella for Momentum, Neuron, Notio Socials Engine and others. |
 
 #### 5. Momentum
 | Field | Value |
@@ -116,7 +138,7 @@ Grouped into four tracks: **AI Builds**, **Apps** (shipped products), **Data Pro
 | Live | https://momentum-2-change.com |
 | Instagram | https://www.instagram.com/momentum.app.3 |
 | Stack | React · Supabase · Vercel · PWA · Capacitor |
-| Description | Habit tracker built on one constraint: only 3 habits. Migrated off Base44 to a fully-owned stack — installable PWA, autonomous activation agent, EU-hosted. A Notio Spiritus product. |
+| Description | Habit tracker that allows 3 habits, no more. Moved off Base44 to its own stack: installable PWA, an autonomous activation agent, EU-hosted. A Notio Spiritus app. |
 
 #### 6. ReginaCaeliCreations
 | Field | Value |
@@ -128,7 +150,7 @@ Grouped into four tracks: **AI Builds**, **Apps** (shipped products), **Data Pro
 | Live | https://reginacaelicreations.com |
 | Instagram | https://www.instagram.com/ReginaCaeliCreations |
 | Stack | Web App · E-commerce · Vercel |
-| Description | E-commerce site for a home baker — rum-soaked Christmas plum cake, home-baked in The Hague. Migrated off Base44 to a hand-built static site on its own domain. Real product, real user, and it's family. |
+| Description | E-commerce site for a home baker — rum-soaked Christmas plum cake, home-baked in The Hague. Migrated off Base44 to a hand-built static site on its own domain. |
 
 #### 7. Womb Prayer Prep
 | Field | Value |
@@ -151,6 +173,18 @@ Grouped into four tracks: **AI Builds**, **Apps** (shipped products), **Data Pro
 | Live | https://kids-crossword-puzzle.vercel.app |
 | Stack | React · Vite · JavaScript · i18n |
 | Description | Browser-based trilingual crossword game for a family with three children (ages 9, 7, 4) who are trilingual in English, Dutch and Malayalam. Difficulty tiers per child, image-and-audio clues for the youngest, first-name entry only, and a simple local leaderboard. Explicitly no ads, no accounts, no arcade mechanics. |
+
+#### 8a. Notio Socials Engine
+| Field | Value |
+|---|---|
+| Type | AI service · Social media |
+| Status | Early access |
+| Domain | Small business marketing |
+| Studio | Notio Spiritus |
+| GitHub | Private repository |
+| Live | https://socials-engine.notiospiritus.org |
+| Stack | Claude Code agents · React · Supabase · Vercel |
+| Description | An AI social media team sold one channel at a time (WhatsApp, Instagram, LinkedIn, Facebook, TikTok, YouTube, Google reviews). Each channel is its own agent; nothing is posted until the owner approves it. First customer is Notio Spiritus itself. |
 
 ---
 
@@ -200,6 +234,16 @@ Grouped into four tracks: **AI Builds**, **Apps** (shipped products), **Data Pro
 | Stack | Data Product Design · Product KPIs |
 | Description | Turns the qualitative question "are we innovative?" into a measurable, Product Owner-aligned KPI set. Applies data product design to engineering team performance intelligence. |
 
+#### 12a. Agentic Benchmarks
+| Field | Value |
+|---|---|
+| Type | Measurement tool · Open source |
+| Status | Public (v0.4.0) |
+| Domain | Delivery measurement |
+| GitHub | https://github.com/jintomjose/agentic-benchmarks |
+| Stack | Python · Azure DevOps · GitHub Actions |
+| Description | Freezes a product's plan from Azure DevOps, then measures the same scope after agents have done the work. Reports calendar speed-up against plan per product and across a portfolio, with the rows behind every number. |
+
 ---
 
 ### RESEARCH & STRATEGY
@@ -225,6 +269,22 @@ Grouped into four tracks: **AI Builds**, **Apps** (shipped products), **Data Pro
 | Live | — |
 | Description | Documenting and driving the shift to AI-native ways of working within an organisation. Covers tooling, process change, and team capability building. |
 
+#### 14a. AI-Native SDLC Playbooks
+| Field | Value |
+|---|---|
+| Type | Research · Open source |
+| Status | Public |
+| GitHub | https://github.com/jintomjose/ai-native-sdlc-playbooks |
+| Description | Compares the AI-native software lifecycle playbooks published by Anthropic, Atlassian, Google Cloud and Shopify: where they agree, where they differ, and what each measures. |
+
+#### 14b. AI Engineer Paris 2026
+| Field | Value |
+|---|---|
+| Type | Talk notes |
+| Status | Public |
+| GitHub | https://github.com/jintomjose/AI-Engineer-Paris-2026 |
+| Description | Deck, links and notes from AI Engineer Paris 2026: agents as users, buyers and workforce. |
+
 ---
 
 ### OTHER
@@ -246,9 +306,9 @@ Grouped into four tracks: **AI Builds**, **Apps** (shipped products), **Data Pro
 | Metric | Value |
 |---|---|
 | Years in Data Domain | 13+ |
-| Total Projects | 15 |
-| Live Deployments | 9 |
-| Active Builds | 3 |
+| Total Projects | 21 |
+| Live Deployments | 11 |
+| Open-source repos | 4 |
 | Domains | 4 (Finance · AI/Web · Product Intelligence · Consumer Apps) |
 
 ---
@@ -272,3 +332,9 @@ Grouped into four tracks: **AI Builds**, **Apps** (shipped products), **Data Pro
 | ReginaCaeliCreations (Instagram) | https://www.instagram.com/ReginaCaeliCreations |
 | Womb Prayer Prep (live) | https://womb-prayer.web.app |
 | Kids Crossword Puzzle (live) | https://kids-crossword-puzzle.vercel.app |
+| Neuron (early access) | https://neuron.notiospiritus.org |
+| Notio Socials Engine (early access) | https://socials-engine.notiospiritus.org |
+| Mini Software Factory (GitHub) | https://github.com/jintomjose/mini-software-factory |
+| Agentic Benchmarks (GitHub) | https://github.com/jintomjose/agentic-benchmarks |
+| AI-Native SDLC Playbooks (GitHub) | https://github.com/jintomjose/ai-native-sdlc-playbooks |
+| Blog | https://jintomjose.github.io/#blog |

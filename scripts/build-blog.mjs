@@ -173,7 +173,7 @@ function blogPanel(posts) {
   return `<section class="blog-panel" id="blogPanel" aria-label="Blog">
   <div class="about-kicker">Blog · Jinto Jose</div>
   <h2 class="bl-title">Notes from building in the open.</h2>
-  <p class="bl-intro">Product, data and AI — first published here, then shared on LinkedIn. Everything lives in <a href="${REPO}" target="_blank" rel="noopener">one GitHub repo</a>. <a href="/blog/feed.xml">RSS</a></p>
+  <p class="bl-intro">Posts on product, data and AI. Most started on LinkedIn; this is where I keep them. The source is in <a href="${REPO}" target="_blank" rel="noopener">one GitHub repo</a>. <a href="/blog/feed.xml">RSS</a></p>
 ${posts.length ? `  <div class="bl-filters" role="group" aria-label="Filter posts">
     <button class="bl-chip on" type="button" data-tag="">All</button>
     ${tags.map(t => `<button class="bl-chip" type="button" data-tag="${esc(t)}">${esc(t)}</button>`).join('\n    ')}
@@ -257,7 +257,7 @@ ${items}
 
 function sitemap(posts) {
   const base = [
-    ['/', '2026-09-07', '1.0'], ['/about/', '2026-11-05', '0.9'], ['/projects.json', '2026-09-07', '0.9'], ['/ai-readable.md', '2026-09-07', '0.9'],
+    ['/', '2026-12-18', '1.0'], ['/about/', '2026-12-18', '0.9'], ['/projects.json', '2026-12-18', '0.9'], ['/ai-readable.md', '2026-12-18', '0.9'],
   ];
   const latest = posts[0]?.date;
   const urls = [...base, ...(posts.length ? [['/posts.json', latest, '0.7'], ['/blog/feed.xml', latest, '0.5']] : []),

@@ -1,21 +1,149 @@
 {
   "person": {
     "name": "Jinto Jose",
-    "title": "Head of Product",
+    "title": "AI Transformation Lead, ING Netherlands",
     "location": "Netherlands",
-    "summary": "Head of Product with 13+ years in the data domain. Specialist in data product design, financial data systems, and AI-native application development. Now building and shipping full-stack AI applications with Claude API, React, Next.js, Vercel, Firebase and Supabase.",
+    "summary": "AI Transformation Lead at ING Netherlands since June 2026; Head of (Data) Product there for the five years before. 13+ years in data. Builds apps and developer tools with coding agents in his own time.",
     "urls": {
       "portfolio": "https://jintomjose.github.io",
       "github": "https://github.com/jintomjose",
       "linkedin": "https://www.linkedin.com/in/jintojose"
     },
     "skills": {
-      "product": ["Data Product Design", "Roadmapping", "OKRs", "Product Owner KPIs", "Agile", "Product-led Growth"],
-      "technical": ["Claude API", "React", "Next.js", "Vite", "TypeScript", "Vercel", "Firebase", "Supabase", "Neon Postgres", "Drizzle", "GitHub Actions", "PWA", "Data Pipelines", "Financial Data Systems"],
-      "domains": ["Financial Services", "AI/ML", "Customer Experience", "Engineering Intelligence", "Consumer Apps"]
+      "product": [
+        "Data Product Design",
+        "Roadmapping",
+        "OKRs",
+        "Product Owner KPIs",
+        "Agile",
+        "Product-led Growth"
+      ],
+      "technical": [
+        "Claude API",
+        "React",
+        "Next.js",
+        "Vite",
+        "TypeScript",
+        "Vercel",
+        "Firebase",
+        "Supabase",
+        "Neon Postgres",
+        "Drizzle",
+        "GitHub Actions",
+        "PWA",
+        "Data Pipelines",
+        "Financial Data Systems"
+      ],
+      "domains": [
+        "Financial Services",
+        "AI/ML",
+        "Customer Experience",
+        "Engineering Intelligence",
+        "Consumer Apps"
+      ]
     }
   },
   "projects": [
+    {
+      "id": "neuron",
+      "name": "Neuron",
+      "type": "AI Application",
+      "category": "ai",
+      "status": "early-access",
+      "description": "Builds a knowledge base, ontology, knowledge graph and start-here brief from a team's repos, documents and meeting transcripts. Every link in the graph is backed by a quote that code verifies.",
+      "stack": [
+        "Python",
+        "LLM"
+      ],
+      "domain": "AI / Team knowledge",
+      "visibility": "private",
+      "urls": {
+        "live": "https://neuron.notiospiritus.org"
+      }
+    },
+    {
+      "id": "mini-software-factory",
+      "name": "Mini Software Factory",
+      "type": "Developer Kit",
+      "category": "ai",
+      "status": "live",
+      "description": "The system around a coding agent, as a kit copied into a repo: intent, spec and plan templates, CLAUDE.md, skills, hooks, and verifier and reviewer subagents.",
+      "stack": [
+        "Claude Code",
+        "Markdown",
+        "Python"
+      ],
+      "domain": "AI / Software delivery",
+      "urls": {
+        "github": "https://github.com/jintomjose/mini-software-factory"
+      }
+    },
+    {
+      "id": "notio-socials-engine",
+      "name": "Notio Socials Engine",
+      "type": "AI Service",
+      "category": "web",
+      "status": "early-access",
+      "description": "An AI social media team sold one channel at a time. One agent per channel, and nothing posts until the owner approves it.",
+      "stack": [
+        "Claude Code",
+        "React",
+        "Supabase",
+        "Vercel"
+      ],
+      "domain": "AI / Marketing",
+      "visibility": "private",
+      "urls": {
+        "live": "https://socials-engine.notiospiritus.org"
+      }
+    },
+    {
+      "id": "agentic-benchmarks",
+      "name": "Agentic Benchmarks",
+      "type": "Measurement Tool",
+      "category": "data",
+      "status": "live",
+      "description": "Freezes a team's Azure DevOps plan, then measures the same scope after agents have done the work: calendar speed-up against plan, per product and across a portfolio.",
+      "stack": [
+        "Python",
+        "Azure DevOps",
+        "GitHub Actions"
+      ],
+      "domain": "Delivery measurement",
+      "urls": {
+        "github": "https://github.com/jintomjose/agentic-benchmarks"
+      }
+    },
+    {
+      "id": "ai-native-sdlc-playbooks",
+      "name": "AI-Native SDLC Playbooks",
+      "type": "Research",
+      "category": "research",
+      "status": "live",
+      "description": "Compares the AI-native software lifecycle playbooks from Anthropic, Atlassian, Google Cloud and Shopify.",
+      "stack": [
+        "Research"
+      ],
+      "domain": "AI / Software delivery",
+      "urls": {
+        "github": "https://github.com/jintomjose/ai-native-sdlc-playbooks"
+      }
+    },
+    {
+      "id": "ai-engineer-paris-2026",
+      "name": "AI Engineer Paris 2026",
+      "type": "Talk Notes",
+      "category": "research",
+      "status": "live",
+      "description": "Deck, links and notes from AI Engineer Paris 2026: agents as users, buyers and workforce.",
+      "stack": [
+        "Notes"
+      ],
+      "domain": "AI",
+      "urls": {
+        "github": "https://github.com/jintomjose/AI-Engineer-Paris-2026"
+      }
+    },
     {
       "id": "inbox-intelligence",
       "name": "Inbox Intelligence",
@@ -23,7 +151,13 @@
       "category": "ai",
       "status": "building",
       "description": "End-to-end AI pipeline that surfaces what actually matters from your inbox. Built with Claude API, Gmail API, and Vercel. Full-stack AI application built from scratch.",
-      "stack": ["Claude API", "Gmail API", "React", "Vite", "Vercel"],
+      "stack": [
+        "Claude API",
+        "Gmail API",
+        "React",
+        "Vite",
+        "Vercel"
+      ],
       "domain": "AI / Productivity",
       "urls": {
         "live": "https://inbox-intelligence-testjj.vercel.app/"
@@ -36,7 +170,12 @@
       "category": "ai",
       "status": "live",
       "description": "AI-powered companion app for deep reading of Catholic papal encyclicals. Features timeline, themes, personal notes, and AI-powered study chat.",
-      "stack": ["Claude API", "React", "Vite", "Vercel"],
+      "stack": [
+        "Claude API",
+        "React",
+        "Vite",
+        "Vercel"
+      ],
       "domain": "Personal / AI",
       "urls": {
         "live": "https://encyclical-companion.vercel.app/"
@@ -49,7 +188,14 @@
       "category": "ai",
       "status": "live",
       "description": "Personal health tracker with a chat-first input port — plain sentences like 'slept 5h, 8k steps' are parsed into structured data, then shown back as a swipeable dashboard of rings, trends and streaks. MVP live, invite-only.",
-      "stack": ["Next.js", "TypeScript", "Neon Postgres", "Drizzle", "Auth.js", "Vercel"],
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Neon Postgres",
+        "Drizzle",
+        "Auth.js",
+        "Vercel"
+      ],
       "domain": "AI / Health",
       "visibility": "private",
       "urls": {
@@ -63,7 +209,12 @@
       "category": "research",
       "status": "live",
       "description": "Interactive research tool comparing AI Hub-and-Spoke operating models across ING, DBS, JP Morgan, Emirates NBD, Revolut, and Bank of America. Covers AI governance, build vs buy decisions, and cultural readiness.",
-      "stack": ["HTML", "CSS", "JavaScript", "Vercel"],
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Vercel"
+      ],
       "domain": "FinTech / Research",
       "urls": {
         "github": "https://github.com/jintomjose/banking-ai-comparison",
@@ -77,7 +228,10 @@
       "category": "research",
       "status": "active",
       "description": "Documenting and driving the shift to AI-native ways of working within an organisation. Covers tooling, process change, and team capability building.",
-      "stack": ["Strategy", "Documentation"],
+      "stack": [
+        "Strategy",
+        "Documentation"
+      ],
       "domain": "AI Strategy / Organisational Change",
       "visibility": "private",
       "urls": {}
@@ -89,7 +243,9 @@
       "category": "data",
       "status": "concept",
       "description": "Portfolio-level Value at Risk (VaR) designed as a consumable data product. Built around data product principles: discoverable, addressable, trustworthy, self-describing. Not a static report.",
-      "stack": ["Data Product Design"],
+      "stack": [
+        "Data Product Design"
+      ],
       "domain": "Finance / Risk",
       "urls": {
         "github": "https://github.com/jintomjose/DataProduct-Value-At-Risk"
@@ -102,7 +258,9 @@
       "category": "data",
       "status": "concept",
       "description": "Real-time daily profit and loss as a self-describing data asset. Built for financial decision-makers, not analysts.",
-      "stack": ["Data Product Design"],
+      "stack": [
+        "Data Product Design"
+      ],
       "domain": "Finance / Analytics",
       "visibility": "private",
       "urls": {}
@@ -114,7 +272,10 @@
       "category": "data",
       "status": "concept",
       "description": "Turns the qualitative question 'are we innovative?' into a measurable, Product Owner-aligned KPI set. Applies data product design thinking to engineering team performance intelligence.",
-      "stack": ["Data Product Design", "Product KPIs"],
+      "stack": [
+        "Data Product Design",
+        "Product KPIs"
+      ],
       "domain": "Product Intelligence / Engineering",
       "urls": {
         "github": "https://github.com/jintomjose/DataProduct-Innovation-Index-4-DevTeams"
@@ -127,7 +288,9 @@
       "category": "data",
       "status": "concept",
       "description": "Data product designed to drive customer contact rates to zero through proactive, intelligent data surfaces.",
-      "stack": ["Data Product Design"],
+      "stack": [
+        "Data Product Design"
+      ],
       "domain": "Customer Experience / Automation",
       "visibility": "private",
       "urls": {}
@@ -139,7 +302,10 @@
       "category": "web",
       "status": "live",
       "description": "Independent app studio building EU-hosted, privacy-first products that respect your time and your data. Umbrella for Momentum and future apps, backed by a private library of reusable Claude skills (Notio-Spiritus-Skills).",
-      "stack": ["Vercel", "Studio"],
+      "stack": [
+        "Vercel",
+        "Studio"
+      ],
       "domain": "App Studio / Netherlands",
       "urls": {
         "live": "https://notiospiritus.org",
@@ -153,7 +319,13 @@
       "category": "web",
       "status": "live",
       "description": "Habit tracker built on one opinionated constraint: only 3 habits. Migrated off Base44 to a fully-owned stack (React, Supabase, Vercel) - installable PWA with an autonomous activation agent. A Notio Spiritus product.",
-      "stack": ["React", "Supabase", "Vercel", "PWA", "Capacitor"],
+      "stack": [
+        "React",
+        "Supabase",
+        "Vercel",
+        "PWA",
+        "Capacitor"
+      ],
       "domain": "Productivity / Habit Design",
       "studio": "Notio Spiritus",
       "urls": {
@@ -168,7 +340,11 @@
       "category": "web",
       "status": "live",
       "description": "E-commerce site for a home baker — rum-soaked Christmas plum cake, home-baked in The Hague. Migrated off Base44 to a hand-built static site on its own domain. Real product, real user, and it's family.",
-      "stack": ["Web App", "E-commerce", "Vercel"],
+      "stack": [
+        "Web App",
+        "E-commerce",
+        "Vercel"
+      ],
       "domain": "E-Commerce / Personal",
       "urls": {
         "github": "https://github.com/jintomjose/ReginaCaeliCreations",
@@ -183,7 +359,13 @@
       "category": "web",
       "status": "live",
       "description": "Mobile-first PWA for a 280-day (40-week) womb-prayer journey — a Malayalam devotional book transcribed and translated to English, fully bilingual, with two parents sharing one journey. Shipped and in use; content-complete (v2.0.0).",
-      "stack": ["React", "Vite", "TypeScript", "Firebase", "PWA"],
+      "stack": [
+        "React",
+        "Vite",
+        "TypeScript",
+        "Firebase",
+        "PWA"
+      ],
       "domain": "Personal / Faith",
       "visibility": "private",
       "urls": {
@@ -197,7 +379,11 @@
       "category": "web",
       "status": "live",
       "description": "Trilingual crossword game for a family of three kids — English, Dutch and Malayalam, with difficulty tiers, image-and-audio clues for the youngest, and a simple local leaderboard. No ads, no accounts, no arcade mechanics.",
-      "stack": ["React", "Vite", "JavaScript"],
+      "stack": [
+        "React",
+        "Vite",
+        "JavaScript"
+      ],
       "domain": "Family / Education",
       "visibility": "private",
       "urls": {
@@ -211,17 +397,18 @@
       "category": "product",
       "status": "complete",
       "description": "Petra PL Wheel assessment framework turned into a product artifact — doc, code, and measurable outcome.",
-      "stack": ["Assessment Design"],
+      "stack": [
+        "Assessment Design"
+      ],
       "domain": "Product Leadership",
       "visibility": "private",
       "urls": {}
     }
   ],
   "meta": {
-    "generated": "2026-09-07",
-    "total_projects": 15,
-    "live_deployments": 9,
-    "active_builds": 3,
+    "generated": "2026-12-18",
+    "total_projects": 21,
+    "live_deployments": 11,
     "years_in_data": "13+",
     "domains": 4,
     "source": "https://jintomjose.github.io",
