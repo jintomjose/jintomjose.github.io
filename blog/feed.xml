@@ -29,6 +29,33 @@
     <category>Product</category>
   </item>
   <item>
+    <title>4 morning briefings became 1 newspaper, in a format refined over 400+ years</title>
+    <link>https://jintomjose.github.io/blog/morning-ledger/</link>
+    <guid isPermaLink="true">https://jintomjose.github.io/blog/morning-ledger/</guid>
+    <pubDate>Fri, 27 Nov 2026 09:00:00 GMT</pubDate>
+    <description>4 morning briefings became 1 newspaper, in a format refined over 400+ years. I grew up when the newspaper landed on the doorstep every morning. I never read…</description>
+    <content:encoded><![CDATA[<p>4 morning briefings became 1 newspaper, in a format refined over 400+ years.</p>
+<p>I grew up when the newspaper landed on the doorstep every morning. I never read the whole thing. I went to the pages I cared about and skipped the rest.</p>
+<p>Digital gave me every page, all day. Inbox, three family calendars, the school app, Substacks, AI news. Each one wanted its own visit before breakfast.</p>
+<p>So I asked Claude to print me a newspaper.</p>
+<p>It began as 4 separate scheduled tasks: a daily briefing, a project status update, a daily reflection and a first version of the Ledger. Four outputs, still four places to look.</p>
+<p>On 15 November I merged them into one edition: The Morning Ledger. At 05:01 Claude reads my sources (read only, it never sends, replies or pays anything), and by 05:10 one page is waiting for me.</p>
+<p>Needs You: max 7 items, ranked by the cost of ignoring them until tomorrow. Invoices, bin day, appointments, replies I owe.<br>Today &amp; Tomorrow from all our calendars, plus the week's weather.<br>School Board, my side projects' progress vs yesterday, and the week ahead.<br>The Second Section: AI news for banking, a short reflection, one line per Substack post.</p>
+<p>The design taught me the most. A newspaper layout has been refined through 400+ years of editions. Masthead, one lead story, short headlines, columns, a front page you scan in a minute. Every iteration taught editors what keeps a reader going. Short and sweet sticks.</p>
+<p>That is why I read mine every single day. The same information as a long digest would just be one more feed.</p>
+<p>It has limits. The school app emails only carry a post's title, so the Ledger tells me what to open, not what it says.</p>
+<p>At work I build something similar with M365 Copilot prompts, but automating it end to end is much harder. Here it simply arrives.</p>
+<p>Credit where it is due: Karen X. Cheng started this with her &quot;Karen Times&quot; on Grok Bot, and Nelson Lee rebuilt the idea for Claude and ChatGPT. Mine runs on Claude's scheduled tasks (what started as Cowork). Links in the first comment.</p>
+<p>Sample edition below, all made-up data.</p>
+<p><img src="/assets/posts/morning-ledger/1.png" alt="A sample front page of The Morning Ledger, styled like a newspaper and stamped &quot;Sample, made-up data&quot;. It shows a lead story about the day ahead, a Needs You column of five items such as an energy invoice and a swimming sign-up, a Today &amp; Tomorrow schedule, a School Board, a Workshop table of side-project progress, This Week, an AI dispatch, the weather and one-line Substack gists." loading="lazy"></p>
+<p>Which section would make your front page?</p>
+<p>P.S. I still read it the old way. Front page first, the rest only if I want it.</p>
+<hr>
+<p>Where the idea came from (the first comment on LinkedIn):<br>Karen X. Cheng's Karen Times (Grok Bot): <a href="https://x.com/karenxcheng/status/2097383854923538770" rel="noopener">https://x.com/karenxcheng/status/2097383854923538770</a><br>Nelson Lee's guide for Claude and ChatGPT: <a href="https://nelsonxlee.substack.com/p/build-your-own-morning-newspaper" rel="noopener">https://nelsonxlee.substack.com/p/build-your-own-morning-newspaper</a></p>]]></content:encoded>
+    <category>AI</category>
+    <category>Productivity</category>
+  </item>
+  <item>
     <title>The work did not disappear. It moved upstream</title>
     <link>https://jintomjose.github.io/blog/work-moved-upstream/</link>
     <guid isPermaLink="true">https://jintomjose.github.io/blog/work-moved-upstream/</guid>
