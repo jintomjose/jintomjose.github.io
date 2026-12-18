@@ -1,6 +1,6 @@
 # Jinto Jose: Portfolio
 
-**AI Transformation Lead at ING · 13+ years in data · Builds with AI in his own time**
+**Deployment Strategist (forward deployed AI) at ING · 13+ years in data · Builds with AI in his own time**
 
 📍 The Netherlands &nbsp;·&nbsp; 🌐 [jintomjose.github.io](https://jintomjose.github.io) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/jintojose) &nbsp;·&nbsp; 🐙 [GitHub](https://github.com/jintomjose)
 
@@ -8,7 +8,7 @@
 
 ## About
 
-I've worked in tech for 17 years, 13 of them in data: pipelines, financial data systems and data products. For the last five of those I was Head of (Data) Product at ING, leading about 55 people across four countries. Since June 2026 I work on AI transformation in ING's strategy office.
+I've worked in tech for 17 years, 13 of them in data: pipelines, financial data systems and data products. For the last five of those I was Head of (Data) Product at ING, leading about 55 people across four countries. Since June 2026 I'm a Deployment Strategist at ING: I take data and AI problems from exec scoping to production.
 
 In my own time I build apps and tools with coding agents, mostly under my small studio, [Notio Spiritus](https://notiospiritus.org), and write about what I learn on the [blog](https://jintomjose.github.io/#blog).
 

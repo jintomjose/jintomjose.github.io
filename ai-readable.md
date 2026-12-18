@@ -9,7 +9,7 @@
 | Field | Value |
 |---|---|
 | Name | Jinto Jose |
-| Role | AI Transformation Lead, ING Netherlands (strategy office), since June 2026 |
+| Role | Deployment Strategist · Forward Deployed AI, ING Netherlands, since June 2026 |
 | Previous role | Head of (Data) Product, ING Netherlands, June 2021 to June 2026 |
 | Location | Netherlands |
 | GitHub | https://github.com/jintomjose |
@@ -21,12 +21,12 @@
 
 ## PROFESSIONAL SUMMARY
 
-Jinto Jose works on AI transformation in ING Netherlands' strategy office: how teams work, decide and build when agents do more of the work. Before that he was Head of (Data) Product at ING for five years, leading about 55 people across the Netherlands, Romania, India and the Philippines. He has 17 years in tech, 13 of them in data: pipelines, financial data systems and data products for banks and a commodity trader. In his own time he builds apps and developer tools with coding agents, mostly under his studio Notio Spiritus, and writes about it on his blog.
+Jinto Jose is a Deployment Strategist (forward deployed AI) at ING Netherlands: he takes data and AI problems from exec scoping to production. Before that he was Head of (Data) Product at ING for five years, leading about 55 people across the Netherlands, Romania, India and the Philippines. He has 17 years in tech, 13 of them in data: pipelines, financial data systems and data products for banks and a commodity trader. In his own time he builds apps and developer tools with coding agents, mostly under his studio Notio Spiritus, and writes about it on his blog.
 
 **Career in three stages:**
 1. **Data (13+ years):** data architecture, pipelines, financial data systems, data product design.
 2. **Product leadership (2019 to 2026):** Product Owner, then Head of (Data) Product at ING.
-3. **AI transformation and building (2025 to present):** AI Transformation Lead at ING since June 2026; builds his own apps and tools with Claude Code, React, Next.js, Vercel, Firebase and Supabase.
+3. **Forward deployed AI and building (2025 to present):** Deployment Strategist at ING since June 2026; builds his own apps and tools with Claude Code, React, Next.js, Vercel, Firebase and Supabase.
 
 **Core domains:** Financial data · AI adoption · Product · Consumer apps
 
