@@ -59,6 +59,11 @@ function markdown(src) {
     } else {
       const buf = [];
       for (; i < lines.length && lines[i].trim() && !/^(```|#{1,3}\s|>|---+\s*$|\s*([-*]|\d+\.)\s+)/.test(lines[i]); i++) buf.push(lines[i]);
+      // two or more image-only lines in a row become a swipeable carousel
+      if (buf.length > 1 && buf.every(l => /^!\[[^\]]*\]\([^)\s]+\)\s*$/.test(l))) {
+        out.push(`<div class="carousel" role="region" aria-label="Carousel, ${buf.length} slides" tabindex="0">\n${buf.map(inline).join('\n')}\n</div>`);
+        continue;
+      }
       out.push(`<p>${inline(buf.join('\n')).replace(/\n/g, '<br>')}</p>`);
     }
   }

@@ -21,6 +21,8 @@ slug: custom-slug                              # optional; defaults to the filen
 
 Markdown supported: headings, paragraphs (single line breaks are kept), lists, `**bold**`, `*italic*`, links, images, inline and fenced code, blockquotes, `---`.
 
+Two or more images on consecutive lines (no blank line between them) become a swipeable carousel.
+
 ## Publish
 
 ```bash
