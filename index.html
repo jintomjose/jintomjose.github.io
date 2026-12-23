@@ -384,6 +384,42 @@
     .p4-carousel-track, .p4-gcard img, .p4-gcard-cta svg, .bl-chip { transition: none; }
   }
 
+  /* DESKTOP + TABLET: every project in a compact grid, page scrolls down. Phones keep the swipe carousel. */
+  @media (min-width: 641px) {
+    .p4-hero-arrows, .p4-dots { display: none; }
+    .p4-carousel-wrap { padding: 28px 48px 56px; }
+    .p4-carousel-track {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(256px, 1fr)); gap: 14px;
+      padding-left: 0; transform: none !important; will-change: auto;
+    }
+    .p4-gcard { width: auto; min-height: 0; border-radius: 12px; }
+    .p4-gcard-overlay { background: linear-gradient(to bottom, rgba(0,0,0,.3) 0%, rgba(0,0,0,.78) 38%, rgba(0,0,0,.94) 100%); }
+    /* in flow, so a tile grows with its text instead of clipping it */
+    .p4-gcard-body { position: relative; height: 100%; min-height: 236px; padding: 16px; display: flex; flex-direction: column; justify-content: flex-end; }
+    .p4-gcard-type { margin-bottom: 5px; letter-spacing: 0.08em; color: rgba(255,255,255,.88); }
+    .p4-gcard-name { font-size: 16px; margin-bottom: 5px; }
+    .p4-gcard-desc { font-size: 12.5px; line-height: 1.45; margin-bottom: 10px; }
+    .p4-gcard-stack { margin-bottom: 10px; }
+    .p4-gcard-tag { padding: 2px 6px; }
+    .p4-gcard-links { flex-direction: row; flex-wrap: wrap; gap: 6px 14px; }
+    .p4-gcard-cta { gap: 5px; padding: 3px 0; }
+  }
+  /* With a mouse: tiles show title, tags and links; hovering (or tabbing to a link) swaps the tags for the full description.
+     Touch screens have no hover, so they keep the short description. */
+  @media (min-width: 641px) and (hover: hover) {
+    .p4-gcard-overlay { background: linear-gradient(to bottom, rgba(0,0,0,.1) 0%, rgba(0,0,0,.72) 58%, rgba(0,0,0,.94) 100%); }
+    .p4-gcard-overlay::after { content: ""; position: absolute; inset: 0; background: rgba(0,0,0,.6); opacity: 0; transition: opacity 0.2s; }
+    .p4-gcard-desc { display: none; -webkit-line-clamp: none; }
+    .p4-gcard:is(:hover, :focus-within) .p4-gcard-desc { display: block; animation: p4-reveal 0.2s ease; }
+    .p4-gcard:is(:hover, :focus-within) .p4-gcard-stack { display: none; }
+    .p4-gcard:is(:hover, :focus-within) .p4-gcard-overlay::after { opacity: 1; }
+  }
+  @keyframes p4-reveal { from { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) {
+    .p4-gcard .p4-gcard-desc { animation: none !important; }
+    .p4-gcard-overlay::after { transition: none !important; }
+  }
+
   /* MOBILE */
   @media (max-width: 640px) {
     .p4-hero { flex-direction: column; align-items: flex-start; padding: 32px 20px 24px; gap: 20px; }
